@@ -1,0 +1,37 @@
+public class OperatorsDemo {
+    public static void main(String[] args) {
+        int a = 10, b = 5;
+        boolean x = true, y = false;
+
+        // Arithmetic
+        System.out.println("Arithmetic:");
+        System.out.println("a + b = " + (a + b));
+        System.out.println("a - b = " + (a - b));
+        System.out.println("a * b = " + (a * b));
+        System.out.println("a / b = " + (a / b));
+        System.out.println("a % b = " + (a % b));
+
+        // Relational
+        System.out.println("\nRelational:");
+        System.out.println("a > b = " + (a > b));
+        System.out.println("a < b = " + (a < b));
+        System.out.println("a == b = " + (a == b));
+        System.out.println("a != b = " + (a != b));
+
+        // Logical
+        System.out.println("\nLogical:");
+        System.out.println("x && y = " + (x && y));
+        System.out.println("x || y = " + (x || y));
+        System.out.println("!x = " + (!x));
+
+        // Unary
+        System.out.println("\nUnary:");
+        System.out.println("++a = " + (++a));
+        System.out.println("--b = " + (--b));
+
+        // Conditional (Ternary)
+        System.out.println("\nConditional:");
+        String result = (a > b) ? "a is greater" : "b is greater";
+        System.out.println(result);
+    }
+}
